@@ -5,7 +5,7 @@ class AboutMe with JsilverDev {
 
   String currentlyDoing = "Learning and coding";
 
-  String currentlyWorkingWith = "Java and Mulesoft";
+  String currentlyWorkingWith = "Java and MuleSoft";
 }
 
 mixin JsilverDev {
@@ -19,17 +19,16 @@ mixin JsilverDev {
     "Laravel",
     "Spring Boot",
     "Flutter",
-    "Angular",
+    "ShellScript",
   ];
 
   List<String> techAndTools = [
-    "MySQL",
-    "PostgreSQL"
-    "SQL Server",
+    "MuleSoft"
+    "SQL",
     "Docker",
+    "Azure",
     "GCP",
     "AWS",
-    "Mulesoft"
   ];
 
 }
