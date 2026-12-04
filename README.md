@@ -12,8 +12,8 @@ public final class AboutMe {
         """.trim();
 
     public final List<String> currentlyWorkingWith = List.of(
-        "Java 17",
-        "MuleSoft 4",
+        "Java",
+        "MuleSoft",
         "DataWeave",
         "Azure",
         "Salesforce"
